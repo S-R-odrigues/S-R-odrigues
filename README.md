@@ -11,7 +11,7 @@
 
 **`Desenvolvedora Backend`** **`Engenharia de Software`**
 
-- Estudante de **Sistemas de Informação** na **UNIPAM (4ºP)**.
+- Estudante de **Sistemas de Informação** na **UNIPAM (5ºP)**.
 
 - **Desenvolvedora de Software** em formação, apaixonada por criar soluções com propósito!
 
